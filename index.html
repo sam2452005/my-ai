@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J.A.S.I - Personal Assistant</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <!-- Link to the new external CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Tone.js for sound effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.7.77/Tone.js"></script>
+</head>
+<body>
+
+    <!-- Main UI Container -->
+    <div id="ui-container">
+        <!-- Top Bar -->
+        <header class="glass-panel">
+            <h1 class="font-orbitron">J.A.S.I PERSONAL ASSISTANT</h1>
+            <div id="clock" class="font-orbitron"></div>
+        </header>
+
+        <!-- Main Content -->
+        <main>
+            <!-- Left Panel -->
+            <div id="left-panel" class="glass-panel">
+                <h2 class="font-orbitron">SYSTEM STATUS</h2>
+                <div class="system-status font-orbitron">
+                    <p>Core Temp: <span class="status-value">42°C</span></p>
+                    <p>Memory Usage: <span class="status-value">38%</span></p>
+                    <p>Network: <span class="status-value">Connected</span></p>
+                    <p>Firewall: <span class="status-value">Active</span></p>
+                </div>
+                <h2 class="font-orbitron">CONVERSATION LOG</h2>
+                <div id="log-container">
+                    <!-- Conversation will be added here -->
+                </div>
+            </div>
+
+            <!-- Center Panel -->
+            <div id="center-panel" class="glass-panel">
+                <div id="orb" class="orb-container">
+                    <div class="orb-ring"></div>
+                    <div class="orb-ring"></div>
+                    <div class="orb-ring"></div>
+                    <div class="orb-ring"></div>
+                    <div class="orb-ring"></div>
+                    <div class="orb-core"></div>
+                    <p id="status-text"></p>
+                </div>
+            </div>
+
+            <!-- Right Panel -->
+            <div id="right-panel" class="glass-panel">
+                <h2 class="font-orbitron">TASKS</h2>
+                <ul>
+                    <li>Process Bilingual Commands</li>
+                    <li>Execute App Shortcuts</li>
+                    <li>Access Gemini AI Core</li>
+                    <li class="highlight-task">✨ Summarize Topics</li>
+                    <li class="highlight-task">✨ Plan My Day</li>
+                    <li>Maintain Witty Banter</li>
+                </ul>
+            </div>
+        </main>
+    </div>
+<script src="script.js"></script>
+   
+
+</body>
+</html>
